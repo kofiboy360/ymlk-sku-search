@@ -1,0 +1,11 @@
+{
+  "version": "1.1.0",
+  "package": "dist/ymlk-sku-search-1.1.0.zip",
+  "description": "Lets customers find products by SKU in the site search, including variation SKUs.",
+  "homepage": "https://ymlktechnologies.com",
+  "requires": "6.0",
+  "tested": "7.1",
+  "requires_php": "7.4",
+  "released": "2026-12-03",
+  "changelog": "<h4>1.1.0</h4><ul><li>Now a general YMLK plugin for any WooCommerce site, with automatic updates.</li></ul>"
+}
